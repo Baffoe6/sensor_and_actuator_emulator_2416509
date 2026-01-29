@@ -1,0 +1,27 @@
+{
+    "mqtt": {
+        "broker": "49c61b879f584ea088a5db4106d1ac39.s1.eu.hivemq.cloud",
+        "port": 8883,
+        "username": "Baffoe6",
+        "password": "Kingsley6@$",
+        "client_id": "device1-emulator",
+        "use_tls": true,
+        "qos": 1
+    },
+    "topics": {
+        "telemetry": "iot/device1/telemetry",
+        "command": "iot/device1/command"
+    },
+    "sensor": {
+        "temperature_min": 20.0,
+        "temperature_max": 30.0,
+        "humidity_min": 40.0,
+        "humidity_max": 70.0,
+        "publish_interval": 5
+    },
+    "device": {
+        "name": "Temperature & Humidity Sensor with Switch",
+        "location": "Room A",
+        "initial_switch_state": false
+    }
+}

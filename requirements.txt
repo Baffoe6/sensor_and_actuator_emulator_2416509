@@ -1,0 +1,6 @@
+# MQTT Client Library
+paho-mqtt==1.6.1
+
+# Additional dependencies (if needed for future enhancements)
+# python-dotenv==1.0.0  # For .env file support
+# pyserial==3.5         # For physical hardware connection
